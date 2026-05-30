@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attack Logs</title>
+</head>
+<body>
+
+<h2>Honeypot Attack Logs</h2>
+
+<table border="1">
+
+<tr>
+    <th>Username</th>
+    <th>Password</th>
+    <th>Attack Type</th>
+    <th>IP Address</th>
+    <th>Device Info</th>
+<th>Login Time</th>
+<th>City</th>
+<th>Country</th>
+</tr>
+
+<tr th:each="log : ${logs}">
+
+    <td th:text="${log.username}"></td>
+    <td th:text="${log.password}"></td>
+    <td th:text="${log.attackType}"></td>
+    <td th:text="${log.ipAddress}"></td>
+    <td th:text="${log.deviceInfo}"></td>
+
+<td th:text="${log.loginTime}"></td>
+<td th:text="${log.city}"></td>
+<td th:text="${log.country}"></td>
+
+</tr>
+
+</table>
+
+</body>
+</html>
